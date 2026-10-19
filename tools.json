@@ -1,0 +1,803 @@
+[
+  {
+    "name": "asciidoc",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Converts AsciiDoc text files to HTML, DocBook and man pages.",
+    "repo_url": "https://github.com/asciidoc-py/asciidoc-py",
+    "homepage": "",
+    "install": "brew install asciidoc"
+  },
+  {
+    "name": "cabal-install",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Builds and installs Haskell packages from Hackage.",
+    "repo_url": "https://github.com/haskell/cabal",
+    "homepage": "",
+    "install": "brew install cabal-install"
+  },
+  {
+    "name": "cmake",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Cross-platform build system generator for C and C++ projects.",
+    "repo_url": "https://github.com/Kitware/CMake",
+    "homepage": "",
+    "install": "brew install cmake"
+  },
+  {
+    "name": "ghc",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "The Glasgow Haskell Compiler. Needed to build pandoc and other Haskell tools from source.",
+    "repo_url": "https://github.com/ghc/ghc",
+    "homepage": "https://www.haskell.org/ghc/",
+    "install": "brew install ghc"
+  },
+  {
+    "name": "go",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "The Go programming language and toolchain.",
+    "repo_url": "https://github.com/golang/go",
+    "homepage": "https://go.dev/",
+    "install": "brew install go"
+  },
+  {
+    "name": "libgit2",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "C library for Git, used by tools that read repos without the git binary.",
+    "repo_url": "https://github.com/libgit2/libgit2",
+    "homepage": "",
+    "install": "brew install libgit2"
+  },
+  {
+    "name": "llvm",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Compiler infrastructure: clang, lld and related tools.",
+    "repo_url": "https://github.com/llvm/llvm-project",
+    "homepage": "",
+    "install": "brew install llvm"
+  },
+  {
+    "name": "meson",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Fast build system used by many open-source C projects.",
+    "repo_url": "https://github.com/mesonbuild/meson",
+    "homepage": "",
+    "install": "brew install meson"
+  },
+  {
+    "name": "nasm",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "x86 assembler, needed to build fast media codecs from source.",
+    "repo_url": "https://github.com/netwide-assembler/nasm",
+    "homepage": "",
+    "install": "brew install nasm"
+  },
+  {
+    "name": "pkgconf",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Reports compiler and linker flags for installed libraries.",
+    "repo_url": "https://github.com/pkgconf/pkgconf",
+    "homepage": "",
+    "install": "brew install pkgconf"
+  },
+  {
+    "name": "sphinx-doc",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "Builds documentation sites from reStructuredText and Markdown.",
+    "repo_url": "https://github.com/sphinx-doc/sphinx",
+    "homepage": "",
+    "install": "brew install sphinx-doc"
+  },
+  {
+    "name": "texinfo",
+    "category": "Build toolchain",
+    "type": "CLI",
+    "description": "GNU documentation format and tools, needed by some source builds.",
+    "repo_url": "",
+    "homepage": "https://www.gnu.org/software/texinfo/",
+    "install": "brew install texinfo"
+  },
+  {
+    "name": "ast-grep",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Searches and rewrites code by syntax-tree pattern instead of plain text.",
+    "repo_url": "https://github.com/ast-grep/ast-grep",
+    "homepage": "",
+    "install": "brew install ast-grep"
+  },
+  {
+    "name": "colima",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Free, lightweight container runtime for macOS that runs Docker without Docker Desktop.",
+    "repo_url": "https://github.com/abiosoft/colima",
+    "homepage": "",
+    "install": "brew install colima"
+  },
+  {
+    "name": "composer",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "PHP dependency manager. We use it for Joomla extensions and PHP libraries.",
+    "repo_url": "https://github.com/composer/composer",
+    "homepage": "",
+    "install": "brew install composer"
+  },
+  {
+    "name": "coreutils",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "GNU versions of core shell utilities on macOS, such as gdate, gls and gsort.",
+    "repo_url": "https://github.com/coreutils/coreutils",
+    "homepage": "https://www.gnu.org/software/coreutils/",
+    "install": "brew install coreutils"
+  },
+  {
+    "name": "docker",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Docker command-line client for building and running containers.",
+    "repo_url": "https://github.com/docker/cli",
+    "homepage": "",
+    "install": "brew install docker"
+  },
+  {
+    "name": "docker-buildx",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Docker CLI plugin for multi-platform builds with BuildKit.",
+    "repo_url": "https://github.com/docker/buildx",
+    "homepage": "",
+    "install": "brew install docker-buildx"
+  },
+  {
+    "name": "docker-compose",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Runs multi-container apps from one YAML file.",
+    "repo_url": "https://github.com/docker/compose",
+    "homepage": "",
+    "install": "brew install docker-compose"
+  },
+  {
+    "name": "gitleaks",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Scans repos and folders for hardcoded secrets before you push.",
+    "repo_url": "https://github.com/gitleaks/gitleaks",
+    "homepage": "",
+    "install": "brew install gitleaks"
+  },
+  {
+    "name": "p7zip",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "7-Zip archiver for the command line.",
+    "repo_url": "https://github.com/p7zip-project/p7zip",
+    "homepage": "",
+    "install": "brew install p7zip"
+  },
+  {
+    "name": "shellcheck",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Lints shell scripts and flags common bash bugs.",
+    "repo_url": "https://github.com/koalaman/shellcheck",
+    "homepage": "",
+    "install": "brew install shellcheck"
+  },
+  {
+    "name": "tailscale",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Private WireGuard network that links our Macs and servers.",
+    "repo_url": "https://github.com/tailscale/tailscale",
+    "homepage": "",
+    "install": "brew install tailscale"
+  },
+  {
+    "name": "tmux",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Terminal multiplexer. Long jobs keep running after you disconnect.",
+    "repo_url": "https://github.com/tmux/tmux",
+    "homepage": "",
+    "install": "brew install tmux"
+  },
+  {
+    "name": "yq",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "jq-style processor for YAML, JSON, XML and TOML.",
+    "repo_url": "https://github.com/mikefarah/yq",
+    "homepage": "",
+    "install": "brew install yq"
+  },
+  {
+    "name": "runpodctl",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "CLI to create, manage and tear down RunPod GPU pods.",
+    "repo_url": "https://github.com/runpod/runpodctl",
+    "homepage": "",
+    "install": "brew install runpod/runpodctl/runpodctl"
+  },
+  {
+    "name": "typescript",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Typed JavaScript. tsc type-checks and compiles our Node scripts.",
+    "repo_url": "https://github.com/microsoft/TypeScript",
+    "homepage": "",
+    "install": "npm install -g typescript"
+  },
+  {
+    "name": "gh",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "GitHub's official CLI for repos, PRs, issues and the API.",
+    "repo_url": "https://github.com/cli/cli",
+    "homepage": "https://cli.github.com/",
+    "install": "brew install gh"
+  },
+  {
+    "name": "uv",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Very fast Python package and tool manager. uvx runs tools without installing them.",
+    "repo_url": "https://github.com/astral-sh/uv",
+    "homepage": "https://docs.astral.sh/uv/",
+    "install": "curl -LsSf https://astral.sh/uv/install.sh | sh"
+  },
+  {
+    "name": "nvm",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Node Version Manager. Installs and switches Node.js versions.",
+    "repo_url": "https://github.com/nvm-sh/nvm",
+    "homepage": "",
+    "install": "see repo README"
+  },
+  {
+    "name": "node",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Node.js JavaScript runtime, used for browser automation and MCP servers.",
+    "repo_url": "https://github.com/nodejs/node",
+    "homepage": "https://nodejs.org/",
+    "install": "nvm install --lts"
+  },
+  {
+    "name": "gcloud-cli",
+    "category": "Data & docs",
+    "type": "CLI",
+    "description": "Google Cloud SDK: gcloud and bq for BigQuery and other Google Cloud services.",
+    "repo_url": "",
+    "homepage": "https://cloud.google.com/sdk",
+    "install": "brew install --cask gcloud-cli"
+  },
+  {
+    "name": "exiftool",
+    "category": "Media",
+    "type": "CLI",
+    "description": "Reads and writes image metadata (EXIF, IPTC, XMP).",
+    "repo_url": "https://github.com/exiftool/exiftool",
+    "homepage": "",
+    "install": "brew install exiftool"
+  },
+  {
+    "name": "ffmpeg",
+    "category": "Media",
+    "type": "CLI",
+    "description": "Converts, cuts and filters almost any audio or video file.",
+    "repo_url": "https://github.com/FFmpeg/FFmpeg",
+    "homepage": "",
+    "install": "brew install ffmpeg"
+  },
+  {
+    "name": "imagemagick",
+    "category": "Media",
+    "type": "CLI",
+    "description": "Batch-converts, resizes and crops images from the command line.",
+    "repo_url": "https://github.com/ImageMagick/ImageMagick",
+    "homepage": "",
+    "install": "brew install imagemagick"
+  },
+  {
+    "name": "jpeg-xl",
+    "category": "Media",
+    "type": "CLI",
+    "description": "JPEG XL and jpegli encoders for smaller images at the same quality.",
+    "repo_url": "https://github.com/libjxl/libjxl",
+    "homepage": "",
+    "install": "brew install jpeg-xl"
+  },
+  {
+    "name": "resvg",
+    "category": "Media",
+    "type": "CLI",
+    "description": "Renders SVG files to PNG with high accuracy.",
+    "repo_url": "https://github.com/linebender/resvg",
+    "homepage": "",
+    "install": "brew install resvg"
+  },
+  {
+    "name": "yt-dlp",
+    "category": "Media",
+    "type": "CLI",
+    "description": "Downloads video, audio and subtitles from YouTube and many other sites.",
+    "repo_url": "https://github.com/yt-dlp/yt-dlp",
+    "homepage": "",
+    "install": "brew install yt-dlp"
+  },
+  {
+    "name": "pillow",
+    "category": "Media",
+    "type": "Python library",
+    "description": "Python imaging library: open, resize, convert and draw on images.",
+    "repo_url": "https://github.com/python-pillow/Pillow",
+    "homepage": "",
+    "install": "python3 -m pip install pillow"
+  },
+  {
+    "name": "opencv-python-headless",
+    "category": "Media",
+    "type": "Python library",
+    "description": "OpenCV computer vision for Python, without the GUI parts.",
+    "repo_url": "https://github.com/opencv/opencv-python",
+    "homepage": "",
+    "install": "python3 -m pip install opencv-python-headless"
+  },
+  {
+    "name": "fonttools",
+    "category": "Media",
+    "type": "Python library",
+    "description": "Python font toolkit. We use it to measure text width for title pixel limits.",
+    "repo_url": "https://github.com/fonttools/fonttools",
+    "homepage": "",
+    "install": "python3 -m pip install fonttools"
+  },
+  {
+    "name": "pandoc",
+    "category": "Data & docs",
+    "type": "CLI",
+    "description": "Converts documents between Markdown, HTML, DOCX, PDF and dozens of other formats.",
+    "repo_url": "https://github.com/jgm/pandoc",
+    "homepage": "",
+    "install": "brew install pandoc"
+  },
+  {
+    "name": "poppler",
+    "category": "Data & docs",
+    "type": "CLI",
+    "description": "PDF tools: pdftotext, pdftoppm, pdfinfo and more.",
+    "repo_url": "",
+    "homepage": "https://poppler.freedesktop.org/",
+    "install": "brew install poppler"
+  },
+  {
+    "name": "googleworkspace-cli",
+    "category": "Data & docs",
+    "type": "CLI",
+    "description": "Google's CLI for Drive, Docs, Sheets, Gmail and Calendar.",
+    "repo_url": "https://github.com/googleworkspace/cli",
+    "homepage": "",
+    "install": "brew install googleworkspace-cli"
+  },
+  {
+    "name": "google-api-python-client",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Official Python client for Google APIs, including Sheets and Drive.",
+    "repo_url": "https://github.com/googleapis/google-api-python-client",
+    "homepage": "",
+    "install": "python3 -m pip install google-api-python-client"
+  },
+  {
+    "name": "google-auth-oauthlib",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "OAuth login helper for Google API scripts.",
+    "repo_url": "https://github.com/googleapis/google-auth-library-python-oauthlib",
+    "homepage": "",
+    "install": "python3 -m pip install google-auth-oauthlib"
+  },
+  {
+    "name": "google-cloud-bigquery",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Python client to query and load data in BigQuery, where our Search Console exports live.",
+    "repo_url": "https://github.com/googleapis/python-bigquery",
+    "homepage": "",
+    "install": "python3 -m pip install google-cloud-bigquery"
+  },
+  {
+    "name": "pyairtable",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Python client for the Airtable API.",
+    "repo_url": "https://github.com/gtalarico/pyairtable",
+    "homepage": "",
+    "install": "python3 -m pip install pyairtable"
+  },
+  {
+    "name": "pypdf",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Pure-Python library to read, split, merge and watermark PDFs.",
+    "repo_url": "https://github.com/py-pdf/pypdf",
+    "homepage": "",
+    "install": "python3 -m pip install pypdf"
+  },
+  {
+    "name": "PyYAML",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "YAML parser for Python.",
+    "repo_url": "https://github.com/yaml/pyyaml",
+    "homepage": "",
+    "install": "python3 -m pip install PyYAML"
+  },
+  {
+    "name": "jsonschema",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Validates JSON data against a JSON Schema.",
+    "repo_url": "https://github.com/python-jsonschema/jsonschema",
+    "homepage": "",
+    "install": "python3 -m pip install jsonschema"
+  },
+  {
+    "name": "orjson",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Fast JSON library for Python.",
+    "repo_url": "https://github.com/ijl/orjson",
+    "homepage": "",
+    "install": "python3 -m pip install orjson"
+  },
+  {
+    "name": "Markdown",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Converts Markdown to HTML in Python.",
+    "repo_url": "https://github.com/Python-Markdown/markdown",
+    "homepage": "",
+    "install": "python3 -m pip install Markdown"
+  },
+  {
+    "name": "plotly",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Interactive charts in Python, exported to HTML or images.",
+    "repo_url": "https://github.com/plotly/plotly.py",
+    "homepage": "",
+    "install": "python3 -m pip install plotly"
+  },
+  {
+    "name": "kaleido",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Exports Plotly charts to PNG, SVG or PDF without a browser.",
+    "repo_url": "https://github.com/plotly/kaleido",
+    "homepage": "",
+    "install": "python3 -m pip install kaleido"
+  },
+  {
+    "name": "datasketch",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "MinHash and LSH for fast near-duplicate detection across many pages.",
+    "repo_url": "https://github.com/ekzhu/datasketch",
+    "homepage": "",
+    "install": "python3 -m pip install datasketch"
+  },
+  {
+    "name": "brotli",
+    "category": "Data & docs",
+    "type": "Python library",
+    "description": "Brotli compression for Python HTTP clients.",
+    "repo_url": "https://github.com/google/brotli",
+    "homepage": "",
+    "install": "python3 -m pip install brotli"
+  },
+  {
+    "name": "curl_cffi",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "Python HTTP client that mimics real browser TLS fingerprints to get past bot checks.",
+    "repo_url": "https://github.com/lexiforest/curl_cffi",
+    "homepage": "",
+    "install": "python3 -m pip install curl_cffi"
+  },
+  {
+    "name": "ddgs",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "DuckDuckGo and multi-engine search from Python, the CLI, or as an MCP server.",
+    "repo_url": "https://github.com/deedy5/ddgs",
+    "homepage": "",
+    "install": "python3 -m pip install ddgs"
+  },
+  {
+    "name": "beautifulsoup4",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "Forgiving HTML parser for pulling data out of web pages.",
+    "repo_url": "",
+    "homepage": "https://www.crummy.com/software/BeautifulSoup/",
+    "install": "python3 -m pip install beautifulsoup4"
+  },
+  {
+    "name": "html2text",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "Converts HTML to clean Markdown text.",
+    "repo_url": "https://github.com/Alir3z4/html2text",
+    "homepage": "",
+    "install": "python3 -m pip install html2text"
+  },
+  {
+    "name": "trafilatura",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "Extracts the main article text and metadata from a web page.",
+    "repo_url": "https://github.com/adbar/trafilatura",
+    "homepage": "",
+    "install": "python3 -m pip install trafilatura"
+  },
+  {
+    "name": "playwright",
+    "category": "Search & scraping",
+    "type": "Python library",
+    "description": "Headless browser automation for Chromium, Firefox and WebKit.",
+    "repo_url": "https://github.com/microsoft/playwright-python",
+    "homepage": "",
+    "install": "python3 -m pip install playwright"
+  },
+  {
+    "name": "firecrawl-cli",
+    "category": "Search & scraping",
+    "type": "CLI",
+    "description": "Firecrawl CLI: scrape, crawl, map and search websites as clean Markdown.",
+    "repo_url": "https://github.com/firecrawl/cli",
+    "homepage": "",
+    "install": "npm install -g firecrawl-cli"
+  },
+  {
+    "name": "firecrawl",
+    "category": "Search & scraping",
+    "type": "Self-hosted server",
+    "description": "Open-source web scraping engine. We self-host it so scrapes cost nothing.",
+    "repo_url": "https://github.com/firecrawl/firecrawl",
+    "homepage": "https://www.firecrawl.dev/",
+    "install": "docker compose (see repo)"
+  },
+  {
+    "name": "searxng",
+    "category": "Search & scraping",
+    "type": "Self-hosted server",
+    "description": "Self-hosted metasearch engine that queries many search engines at once.",
+    "repo_url": "https://github.com/searxng/searxng",
+    "homepage": "https://docs.searxng.org/",
+    "install": "docker (see repo)"
+  },
+  {
+    "name": "lighthouse",
+    "category": "SEO & web audits",
+    "type": "CLI",
+    "description": "Google's audit tool for performance, Core Web Vitals, accessibility and SEO.",
+    "repo_url": "https://github.com/GoogleChrome/lighthouse",
+    "homepage": "",
+    "install": "npm install -g lighthouse"
+  },
+  {
+    "name": "pa11y",
+    "category": "SEO & web audits",
+    "type": "CLI",
+    "description": "Command-line accessibility tester for web pages.",
+    "repo_url": "https://github.com/pa11y/pa11y",
+    "homepage": "",
+    "install": "npm install -g pa11y"
+  },
+  {
+    "name": "textstat",
+    "category": "SEO & web audits",
+    "type": "Python library",
+    "description": "Readability scores (Flesch, Gunning Fog, SMOG) for blog copy.",
+    "repo_url": "https://github.com/textstat/textstat",
+    "homepage": "",
+    "install": "python3 -m pip install textstat"
+  },
+  {
+    "name": "ollama",
+    "category": "AI & LLM",
+    "type": "CLI",
+    "description": "Runs open-weight LLMs locally. We use it for bulk, low-stakes text jobs.",
+    "repo_url": "https://github.com/ollama/ollama",
+    "homepage": "https://ollama.com/",
+    "install": "download from ollama.com"
+  },
+  {
+    "name": "claude-code",
+    "category": "AI & LLM",
+    "type": "CLI",
+    "description": "Anthropic's agentic coding tool for the terminal. Runs everything else on this list.",
+    "repo_url": "https://github.com/anthropics/claude-code",
+    "homepage": "https://claude.com/claude-code",
+    "install": "curl -fsSL https://claude.ai/install.sh | bash"
+  },
+  {
+    "name": "notebooklm-mcp-cli",
+    "category": "AI & LLM",
+    "type": "CLI",
+    "description": "Unofficial CLI and MCP server for Google NotebookLM notebooks, sources and audio overviews.",
+    "repo_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+    "homepage": "",
+    "install": "uv tool install notebooklm-mcp-cli"
+  },
+  {
+    "name": "qmd",
+    "category": "Claude add-ons",
+    "type": "CLI + MCP + plugin",
+    "description": "Local hybrid (keyword + vector) search over Markdown notes. CLI, MCP server and Claude plugin.",
+    "repo_url": "https://github.com/tobi/qmd",
+    "homepage": "",
+    "install": "npm install -g @tobilu/qmd"
+  },
+  {
+    "name": "superpowers",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Claude Code plugin with skills for planning, TDD, debugging and code review.",
+    "repo_url": "https://github.com/obra/superpowers",
+    "homepage": "",
+    "install": "/plugin install superpowers@claude-plugins-official"
+  },
+  {
+    "name": "superpowers-chrome",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Claude Code plugin that drives Chrome over the DevTools Protocol, as a skill or a light MCP server.",
+    "repo_url": "https://github.com/obra/superpowers-chrome",
+    "homepage": "",
+    "install": "/plugin install superpowers-chrome@superpowers-marketplace"
+  },
+  {
+    "name": "marketing",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Anthropic's marketing plugin: content drafts, campaign plans, brand voice, competitor analysis and reporting.",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "homepage": "",
+    "install": "/plugin install marketing@knowledge-work-plugins"
+  },
+  {
+    "name": "sales",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Anthropic's sales plugin: call prep, follow-ups, account research, pipeline review and forecasts.",
+    "repo_url": "https://github.com/anthropics/knowledge-work-plugins",
+    "homepage": "",
+    "install": "/plugin install sales@knowledge-work-plugins"
+  },
+  {
+    "name": "claude-md-management",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Plugin that audits CLAUDE.md files and saves session learnings into project memory.",
+    "repo_url": "https://github.com/anthropics/claude-plugins-official",
+    "homepage": "",
+    "install": "/plugin install claude-md-management@claude-plugins-official"
+  },
+  {
+    "name": "frontend-design",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Plugin skill for distinctive, production-grade front-end UI that avoids generic AI looks.",
+    "repo_url": "https://github.com/anthropics/claude-plugins-official",
+    "homepage": "",
+    "install": "/plugin install frontend-design@claude-plugins-official"
+  },
+  {
+    "name": "chrome-devtools-mcp",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "Google's MCP server for Chrome DevTools: debug, trace and automate Chrome.",
+    "repo_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "homepage": "",
+    "install": "/plugin install chrome-devtools-mcp@claude-plugins-official"
+  },
+  {
+    "name": "runpod",
+    "category": "Claude add-ons",
+    "type": "Claude plugin",
+    "description": "RunPod's Claude plugin and MCP server for managing GPU pods.",
+    "repo_url": "https://github.com/runpod/runpod-plugins-official",
+    "homepage": "",
+    "install": "/plugin install runpod@runpod"
+  },
+  {
+    "name": "chrome-mcp-server",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "Local MCP server for the Ruminer Chrome extension, which archives AI chats to Markdown.",
+    "repo_url": "https://github.com/casterkay/ruminer-browser-agent",
+    "homepage": "",
+    "install": "npm install -g chrome-mcp-server"
+  },
+  {
+    "name": "exa-mcp",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "Exa's MCP server for neural web search and page fetch.",
+    "repo_url": "https://github.com/exa-labs/exa-mcp-server",
+    "homepage": "https://exa.ai/",
+    "install": "claude mcp add --transport http exa https://mcp.exa.ai/mcp"
+  },
+  {
+    "name": "tavily-mcp",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "Tavily's MCP server for search, extract, crawl and research.",
+    "repo_url": "https://github.com/tavily-ai/tavily-mcp",
+    "homepage": "https://tavily.com/",
+    "install": "see repo README"
+  },
+  {
+    "name": "firecrawl-mcp",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "Firecrawl's MCP server. Points at the cloud API or a self-hosted instance.",
+    "repo_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+    "homepage": "",
+    "install": "claude mcp add firecrawl -- npx -y firecrawl-mcp"
+  },
+  {
+    "name": "mcp-searxng",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "MCP server that searches through a SearXNG instance.",
+    "repo_url": "https://github.com/ihor-sokoliuk/mcp-searxng",
+    "homepage": "",
+    "install": "claude mcp add searxng -- npx -y mcp-searxng"
+  },
+  {
+    "name": "mcp-gsc",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "MCP server for Google Search Console: queries, pages, indexing and sitemaps.",
+    "repo_url": "https://github.com/AminForou/mcp-gsc",
+    "homepage": "",
+    "install": "uvx --from git+https://github.com/AminForou/mcp-gsc mcp-gsc"
+  },
+  {
+    "name": "screaming-frog-mcp",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "Screaming Frog SEO Spider's built-in MCP server: crawl and export from Claude.",
+    "repo_url": "",
+    "homepage": "https://www.screamingfrog.co.uk/seo-spider/",
+    "install": "ships with the SEO Spider app"
+  },
+  {
+    "name": "dataforseo-mcp",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "DataForSEO's MCP server for SERP, keyword and backlink data.",
+    "repo_url": "https://github.com/dataforseo/mcp-server-typescript",
+    "homepage": "https://dataforseo.com/",
+    "install": "see repo README"
+  }
+]
