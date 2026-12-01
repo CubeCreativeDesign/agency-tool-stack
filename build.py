@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 FIELDS = ["name", "category", "type", "description", "repo_url", "homepage", "install"]
 CATEGORIES = [
     "AI & LLM", "Claude add-ons", "Search & scraping", "SEO & web audits",
-    "Data & docs", "Media", "Dev & CLI", "Build toolchain",
+    "Data & docs", "Media", "Dev & CLI",
 ]
 REPO = "https://github.com/CubeCreativeDesign/agency-tool-stack"
 PAGES = "https://cubecreativedesign.github.io/agency-tool-stack/"
@@ -51,14 +51,23 @@ def write_readme(rows, today):
     out = [
         "# Agency Tool Stack",
         "",
-        f"The {len(rows)} tools that [Cube Creative Design](https://cubecreative.design/) runs on one Mac to do "
-        "SEO, content, research and reporting for pest control companies and private schools. "
+        f"The {len(rows)} tools that [Cube Creative Design](https://cubecreative.design/) runs on one shared Linux server "
+        "to do SEO, content, research and reporting for pest control companies and private schools. "
         "Most of it is driven through [Claude Code](https://github.com/anthropics/claude-code).",
         "",
         f"**Browse and filter the list:** {PAGES}  ",
         "**Download:** [tools.csv](tools.csv)",
         "",
         f"Last updated {today}. Each row links to the GitHub repo, or to the vendor site when there's no public repo.",
+        "",
+        "## How we use it",
+        "",
+        "- Eight of us log in to one dedicated Linux server. Each person runs their own Claude Code session there.",
+        "- Claude Code drives almost everything below: blog research and drafts, Joomla site work, SEO fixes, crawls, reports and video.",
+        "- We self-host search (SearXNG), page scraping (Firecrawl) and local doc search (qmd) to keep costs and data in-house.",
+        "- Audio runs on open models: faster-whisper for transcripts and Kokoro for text-to-speech.",
+        "- Hermes, an open-source agent in our Slack, runs scheduled jobs and posts to LinkedIn after a human says yes.",
+        "- A person approves anything that goes out.",
         "",
         "## Contents",
         "",
@@ -83,7 +92,7 @@ def write_readme(rows, today):
         "## Rebuild it on your own machine",
         "",
         "```bash",
-        "python3 collect.py   # reads brew, uv, npm -g, pip and Claude plugins -> inventory.json",
+        "python3 collect.py   # reads brew, uv, npm -g, pip and Claude plugins (written for macOS; adapt the sources for Linux) -> inventory.json",
         "# curate inventory.json into tools.json (drop private items, write descriptions)",
         "python3 build.py     # tools.json -> tools.csv, README.md, index.html",
         "```",
@@ -128,7 +137,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agency Tool Stack</title>
-<meta name="description" content="The {{COUNT}} open-source tools, Claude add-ons and connectors a marketing agency runs on one Mac.">
+<meta name="description" content="The {{COUNT}} open-source tools, Claude add-ons and connectors a marketing agency runs on one shared Linux server.">
 <style>
 :root {
   --bg: #fbfaf7; --surface: #ffffff; --text: #1d1c1a; --muted: #6b6860; --line: #e6e2d9;
@@ -188,7 +197,7 @@ footer { margin-top: 32px; color: var(--muted); font-size: 0.85rem; }
 <body>
 <main>
   <h1>Agency Tool Stack</h1>
-  <p class="lede">The {{COUNT}} tools <a href="https://cubecreative.design/">Cube Creative Design</a> runs on one Mac
+  <p class="lede">The {{COUNT}} tools <a href="https://cubecreative.design/">Cube Creative Design</a> runs on one shared Linux server
   for SEO, content, research and reporting. Most of it runs through
   <a href="https://github.com/anthropics/claude-code">Claude Code</a>. Every row links to its repo.</p>
   <div class="controls">

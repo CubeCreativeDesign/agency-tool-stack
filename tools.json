@@ -1,113 +1,5 @@
 [
   {
-    "name": "asciidoc",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Converts AsciiDoc text files to HTML, DocBook and man pages.",
-    "repo_url": "https://github.com/asciidoc-py/asciidoc-py",
-    "homepage": "",
-    "install": "brew install asciidoc"
-  },
-  {
-    "name": "cabal-install",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Builds and installs Haskell packages from Hackage.",
-    "repo_url": "https://github.com/haskell/cabal",
-    "homepage": "",
-    "install": "brew install cabal-install"
-  },
-  {
-    "name": "cmake",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Cross-platform build system generator for C and C++ projects.",
-    "repo_url": "https://github.com/Kitware/CMake",
-    "homepage": "",
-    "install": "brew install cmake"
-  },
-  {
-    "name": "ghc",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "The Glasgow Haskell Compiler. Needed to build pandoc and other Haskell tools from source.",
-    "repo_url": "https://github.com/ghc/ghc",
-    "homepage": "https://www.haskell.org/ghc/",
-    "install": "brew install ghc"
-  },
-  {
-    "name": "go",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "The Go programming language and toolchain.",
-    "repo_url": "https://github.com/golang/go",
-    "homepage": "https://go.dev/",
-    "install": "brew install go"
-  },
-  {
-    "name": "libgit2",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "C library for Git, used by tools that read repos without the git binary.",
-    "repo_url": "https://github.com/libgit2/libgit2",
-    "homepage": "",
-    "install": "brew install libgit2"
-  },
-  {
-    "name": "llvm",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Compiler infrastructure: clang, lld and related tools.",
-    "repo_url": "https://github.com/llvm/llvm-project",
-    "homepage": "",
-    "install": "brew install llvm"
-  },
-  {
-    "name": "meson",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Fast build system used by many open-source C projects.",
-    "repo_url": "https://github.com/mesonbuild/meson",
-    "homepage": "",
-    "install": "brew install meson"
-  },
-  {
-    "name": "nasm",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "x86 assembler, needed to build fast media codecs from source.",
-    "repo_url": "https://github.com/netwide-assembler/nasm",
-    "homepage": "",
-    "install": "brew install nasm"
-  },
-  {
-    "name": "pkgconf",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Reports compiler and linker flags for installed libraries.",
-    "repo_url": "https://github.com/pkgconf/pkgconf",
-    "homepage": "",
-    "install": "brew install pkgconf"
-  },
-  {
-    "name": "sphinx-doc",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "Builds documentation sites from reStructuredText and Markdown.",
-    "repo_url": "https://github.com/sphinx-doc/sphinx",
-    "homepage": "",
-    "install": "brew install sphinx-doc"
-  },
-  {
-    "name": "texinfo",
-    "category": "Build toolchain",
-    "type": "CLI",
-    "description": "GNU documentation format and tools, needed by some source builds.",
-    "repo_url": "",
-    "homepage": "https://www.gnu.org/software/texinfo/",
-    "install": "brew install texinfo"
-  },
-  {
     "name": "ast-grep",
     "category": "Dev & CLI",
     "type": "CLI",
@@ -117,15 +9,6 @@
     "install": "brew install ast-grep"
   },
   {
-    "name": "colima",
-    "category": "Dev & CLI",
-    "type": "CLI",
-    "description": "Free, lightweight container runtime for macOS that runs Docker without Docker Desktop.",
-    "repo_url": "https://github.com/abiosoft/colima",
-    "homepage": "",
-    "install": "brew install colima"
-  },
-  {
     "name": "composer",
     "category": "Dev & CLI",
     "type": "CLI",
@@ -133,15 +16,6 @@
     "repo_url": "https://github.com/composer/composer",
     "homepage": "",
     "install": "brew install composer"
-  },
-  {
-    "name": "coreutils",
-    "category": "Dev & CLI",
-    "type": "CLI",
-    "description": "GNU versions of core shell utilities on macOS, such as gdate, gls and gsort.",
-    "repo_url": "https://github.com/coreutils/coreutils",
-    "homepage": "https://www.gnu.org/software/coreutils/",
-    "install": "brew install coreutils"
   },
   {
     "name": "docker",
@@ -259,15 +133,6 @@
     "repo_url": "https://github.com/astral-sh/uv",
     "homepage": "https://docs.astral.sh/uv/",
     "install": "curl -LsSf https://astral.sh/uv/install.sh | sh"
-  },
-  {
-    "name": "nvm",
-    "category": "Dev & CLI",
-    "type": "CLI",
-    "description": "Node Version Manager. Installs and switches Node.js versions.",
-    "repo_url": "https://github.com/nvm-sh/nvm",
-    "homepage": "",
-    "install": "see repo README"
   },
   {
     "name": "node",
@@ -579,7 +444,7 @@
     "name": "firecrawl",
     "category": "Search & scraping",
     "type": "Self-hosted server",
-    "description": "Open-source web scraping engine. We self-host it so scrapes cost nothing.",
+    "description": "Open-source web scraping engine. We self-host it so scrapes cost nothing. We self-host it in Docker and keep the cloud API as a fallback.",
     "repo_url": "https://github.com/firecrawl/firecrawl",
     "homepage": "https://www.firecrawl.dev/",
     "install": "docker compose (see repo)"
@@ -588,7 +453,7 @@
     "name": "searxng",
     "category": "Search & scraping",
     "type": "Self-hosted server",
-    "description": "Self-hosted metasearch engine that queries many search engines at once.",
+    "description": "Self-hosted metasearch engine that queries many search engines at once. Self-hosted on our server; the first step of blog research.",
     "repo_url": "https://github.com/searxng/searxng",
     "homepage": "https://docs.searxng.org/",
     "install": "docker (see repo)"
@@ -624,7 +489,7 @@
     "name": "ollama",
     "category": "AI & LLM",
     "type": "CLI",
-    "description": "Runs open-weight LLMs locally. We use it for bulk, low-stakes text jobs.",
+    "description": "Runs open-weight LLMs locally. We use it on a laptop for inbox triage and other bulk, low-stakes text jobs.",
     "repo_url": "https://github.com/ollama/ollama",
     "homepage": "https://ollama.com/",
     "install": "download from ollama.com"
@@ -637,15 +502,6 @@
     "repo_url": "https://github.com/anthropics/claude-code",
     "homepage": "https://claude.com/claude-code",
     "install": "curl -fsSL https://claude.ai/install.sh | bash"
-  },
-  {
-    "name": "notebooklm-mcp-cli",
-    "category": "AI & LLM",
-    "type": "CLI",
-    "description": "Unofficial CLI and MCP server for Google NotebookLM notebooks, sources and audio overviews.",
-    "repo_url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
-    "homepage": "",
-    "install": "uv tool install notebooklm-mcp-cli"
   },
   {
     "name": "qmd",
@@ -711,15 +567,6 @@
     "install": "/plugin install frontend-design@claude-plugins-official"
   },
   {
-    "name": "chrome-devtools-mcp",
-    "category": "Claude add-ons",
-    "type": "Claude plugin",
-    "description": "Google's MCP server for Chrome DevTools: debug, trace and automate Chrome.",
-    "repo_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "homepage": "",
-    "install": "/plugin install chrome-devtools-mcp@claude-plugins-official"
-  },
-  {
     "name": "runpod",
     "category": "Claude add-ons",
     "type": "Claude plugin",
@@ -727,15 +574,6 @@
     "repo_url": "https://github.com/runpod/runpod-plugins-official",
     "homepage": "",
     "install": "/plugin install runpod@runpod"
-  },
-  {
-    "name": "chrome-mcp-server",
-    "category": "Claude add-ons",
-    "type": "MCP server",
-    "description": "Local MCP server for the Ruminer Chrome extension, which archives AI chats to Markdown.",
-    "repo_url": "https://github.com/casterkay/ruminer-browser-agent",
-    "homepage": "",
-    "install": "npm install -g chrome-mcp-server"
   },
   {
     "name": "exa-mcp",
@@ -765,33 +603,6 @@
     "install": "claude mcp add firecrawl -- npx -y firecrawl-mcp"
   },
   {
-    "name": "mcp-searxng",
-    "category": "Claude add-ons",
-    "type": "MCP server",
-    "description": "MCP server that searches through a SearXNG instance.",
-    "repo_url": "https://github.com/ihor-sokoliuk/mcp-searxng",
-    "homepage": "",
-    "install": "claude mcp add searxng -- npx -y mcp-searxng"
-  },
-  {
-    "name": "mcp-gsc",
-    "category": "Claude add-ons",
-    "type": "MCP server",
-    "description": "MCP server for Google Search Console: queries, pages, indexing and sitemaps.",
-    "repo_url": "https://github.com/AminForou/mcp-gsc",
-    "homepage": "",
-    "install": "uvx --from git+https://github.com/AminForou/mcp-gsc mcp-gsc"
-  },
-  {
-    "name": "screaming-frog-mcp",
-    "category": "Claude add-ons",
-    "type": "MCP server",
-    "description": "Screaming Frog SEO Spider's built-in MCP server: crawl and export from Claude.",
-    "repo_url": "",
-    "homepage": "https://www.screamingfrog.co.uk/seo-spider/",
-    "install": "ships with the SEO Spider app"
-  },
-  {
     "name": "dataforseo-mcp",
     "category": "Claude add-ons",
     "type": "MCP server",
@@ -799,5 +610,68 @@
     "repo_url": "https://github.com/dataforseo/mcp-server-typescript",
     "homepage": "https://dataforseo.com/",
     "install": "see repo README"
+  },
+  {
+    "name": "hermes-agent",
+    "category": "AI & LLM",
+    "type": "Agent",
+    "description": "Nous Research's open-source agent. Ours lives in Slack, runs scheduled jobs and publishes LinkedIn posts after a human yes.",
+    "repo_url": "https://github.com/NousResearch/hermes-agent",
+    "homepage": "",
+    "install": ""
+  },
+  {
+    "name": "faster-whisper",
+    "category": "Media",
+    "type": "Python library",
+    "description": "Fast Whisper speech-to-text. Podcast, interview and webinar transcripts, and caption timing.",
+    "repo_url": "https://github.com/SYSTRAN/faster-whisper",
+    "homepage": "",
+    "install": "pip install faster-whisper"
+  },
+  {
+    "name": "kokoro-onnx",
+    "category": "Media",
+    "type": "Python library",
+    "description": "Offline text-to-speech with the Kokoro model. We turn book chapters in Google Docs into MP3s for review.",
+    "repo_url": "https://github.com/thewh1teagle/kokoro-onnx",
+    "homepage": "",
+    "install": "pip install kokoro-onnx"
+  },
+  {
+    "name": "hyperframes",
+    "category": "Media",
+    "type": "CLI",
+    "description": "HeyGen's open-source HTML-to-video renderer. Social clips, explainers and title cards made with Claude Code.",
+    "repo_url": "https://github.com/heygen-com/hyperframes",
+    "homepage": "",
+    "install": "npx hyperframes"
+  },
+  {
+    "name": "markitdown",
+    "category": "Data & docs",
+    "type": "CLI",
+    "description": "Converts Office files and PDFs to Markdown so Claude reads text, not raw files. Saves tokens.",
+    "repo_url": "https://github.com/microsoft/markitdown",
+    "homepage": "",
+    "install": "pip install markitdown"
+  },
+  {
+    "name": "cloudflared",
+    "category": "Dev & CLI",
+    "type": "CLI",
+    "description": "Cloudflare Tunnel client. Puts our own read-only MCP connector online behind a company-only Google login.",
+    "repo_url": "https://github.com/cloudflare/cloudflared",
+    "homepage": "",
+    "install": ""
+  },
+  {
+    "name": "toggl-mcp-server",
+    "category": "Claude add-ons",
+    "type": "MCP server",
+    "description": "MCP server for Toggl time tracking. We run a fork with tags, clients, tasks and date-range queries added.",
+    "repo_url": "https://github.com/abhinav24jha/toggl-mcp-server",
+    "homepage": "",
+    "install": ""
   }
 ]

@@ -1,32 +1,28 @@
 name,category,type,description,repo_url,homepage,install
 claude-code,AI & LLM,CLI,Anthropic's agentic coding tool for the terminal. Runs everything else on this list.,https://github.com/anthropics/claude-code,https://claude.com/claude-code,curl -fsSL https://claude.ai/install.sh | bash
-notebooklm-mcp-cli,AI & LLM,CLI,"Unofficial CLI and MCP server for Google NotebookLM notebooks, sources and audio overviews.",https://github.com/jacob-bd/gemini-notebook-mcp-cli,,uv tool install notebooklm-mcp-cli
-ollama,AI & LLM,CLI,"Runs open-weight LLMs locally. We use it for bulk, low-stakes text jobs.",https://github.com/ollama/ollama,https://ollama.com/,download from ollama.com
-chrome-devtools-mcp,Claude add-ons,Claude plugin,"Google's MCP server for Chrome DevTools: debug, trace and automate Chrome.",https://github.com/ChromeDevTools/chrome-devtools-mcp,,/plugin install chrome-devtools-mcp@claude-plugins-official
-chrome-mcp-server,Claude add-ons,MCP server,"Local MCP server for the Ruminer Chrome extension, which archives AI chats to Markdown.",https://github.com/casterkay/ruminer-browser-agent,,npm install -g chrome-mcp-server
+hermes-agent,AI & LLM,Agent,"Nous Research's open-source agent. Ours lives in Slack, runs scheduled jobs and publishes LinkedIn posts after a human yes.",https://github.com/NousResearch/hermes-agent,,
+ollama,AI & LLM,CLI,"Runs open-weight LLMs locally. We use it on a laptop for inbox triage and other bulk, low-stakes text jobs.",https://github.com/ollama/ollama,https://ollama.com/,download from ollama.com
 claude-md-management,Claude add-ons,Claude plugin,Plugin that audits CLAUDE.md files and saves session learnings into project memory.,https://github.com/anthropics/claude-plugins-official,,/plugin install claude-md-management@claude-plugins-official
 dataforseo-mcp,Claude add-ons,MCP server,"DataForSEO's MCP server for SERP, keyword and backlink data.",https://github.com/dataforseo/mcp-server-typescript,https://dataforseo.com/,see repo README
 exa-mcp,Claude add-ons,MCP server,Exa's MCP server for neural web search and page fetch.,https://github.com/exa-labs/exa-mcp-server,https://exa.ai/,claude mcp add --transport http exa https://mcp.exa.ai/mcp
 firecrawl-mcp,Claude add-ons,MCP server,Firecrawl's MCP server. Points at the cloud API or a self-hosted instance.,https://github.com/firecrawl/firecrawl-mcp-server,,claude mcp add firecrawl -- npx -y firecrawl-mcp
 frontend-design,Claude add-ons,Claude plugin,"Plugin skill for distinctive, production-grade front-end UI that avoids generic AI looks.",https://github.com/anthropics/claude-plugins-official,,/plugin install frontend-design@claude-plugins-official
 marketing,Claude add-ons,Claude plugin,"Anthropic's marketing plugin: content drafts, campaign plans, brand voice, competitor analysis and reporting.",https://github.com/anthropics/knowledge-work-plugins,,/plugin install marketing@knowledge-work-plugins
-mcp-gsc,Claude add-ons,MCP server,"MCP server for Google Search Console: queries, pages, indexing and sitemaps.",https://github.com/AminForou/mcp-gsc,,uvx --from git+https://github.com/AminForou/mcp-gsc mcp-gsc
-mcp-searxng,Claude add-ons,MCP server,MCP server that searches through a SearXNG instance.,https://github.com/ihor-sokoliuk/mcp-searxng,,claude mcp add searxng -- npx -y mcp-searxng
 qmd,Claude add-ons,CLI + MCP + plugin,"Local hybrid (keyword + vector) search over Markdown notes. CLI, MCP server and Claude plugin.",https://github.com/tobi/qmd,,npm install -g @tobilu/qmd
 runpod,Claude add-ons,Claude plugin,RunPod's Claude plugin and MCP server for managing GPU pods.,https://github.com/runpod/runpod-plugins-official,,/plugin install runpod@runpod
 sales,Claude add-ons,Claude plugin,"Anthropic's sales plugin: call prep, follow-ups, account research, pipeline review and forecasts.",https://github.com/anthropics/knowledge-work-plugins,,/plugin install sales@knowledge-work-plugins
-screaming-frog-mcp,Claude add-ons,MCP server,Screaming Frog SEO Spider's built-in MCP server: crawl and export from Claude.,,https://www.screamingfrog.co.uk/seo-spider/,ships with the SEO Spider app
 superpowers,Claude add-ons,Claude plugin,"Claude Code plugin with skills for planning, TDD, debugging and code review.",https://github.com/obra/superpowers,,/plugin install superpowers@claude-plugins-official
 superpowers-chrome,Claude add-ons,Claude plugin,"Claude Code plugin that drives Chrome over the DevTools Protocol, as a skill or a light MCP server.",https://github.com/obra/superpowers-chrome,,/plugin install superpowers-chrome@superpowers-marketplace
 tavily-mcp,Claude add-ons,MCP server,"Tavily's MCP server for search, extract, crawl and research.",https://github.com/tavily-ai/tavily-mcp,https://tavily.com/,see repo README
+toggl-mcp-server,Claude add-ons,MCP server,"MCP server for Toggl time tracking. We run a fork with tags, clients, tasks and date-range queries added.",https://github.com/abhinav24jha/toggl-mcp-server,,
 beautifulsoup4,Search & scraping,Python library,Forgiving HTML parser for pulling data out of web pages.,,https://www.crummy.com/software/BeautifulSoup/,python3 -m pip install beautifulsoup4
 curl_cffi,Search & scraping,Python library,Python HTTP client that mimics real browser TLS fingerprints to get past bot checks.,https://github.com/lexiforest/curl_cffi,,python3 -m pip install curl_cffi
 ddgs,Search & scraping,Python library,"DuckDuckGo and multi-engine search from Python, the CLI, or as an MCP server.",https://github.com/deedy5/ddgs,,python3 -m pip install ddgs
-firecrawl,Search & scraping,Self-hosted server,Open-source web scraping engine. We self-host it so scrapes cost nothing.,https://github.com/firecrawl/firecrawl,https://www.firecrawl.dev/,docker compose (see repo)
+firecrawl,Search & scraping,Self-hosted server,Open-source web scraping engine. We self-host it so scrapes cost nothing. We self-host it in Docker and keep the cloud API as a fallback.,https://github.com/firecrawl/firecrawl,https://www.firecrawl.dev/,docker compose (see repo)
 firecrawl-cli,Search & scraping,CLI,"Firecrawl CLI: scrape, crawl, map and search websites as clean Markdown.",https://github.com/firecrawl/cli,,npm install -g firecrawl-cli
 html2text,Search & scraping,Python library,Converts HTML to clean Markdown text.,https://github.com/Alir3z4/html2text,,python3 -m pip install html2text
 playwright,Search & scraping,Python library,"Headless browser automation for Chromium, Firefox and WebKit.",https://github.com/microsoft/playwright-python,,python3 -m pip install playwright
-searxng,Search & scraping,Self-hosted server,Self-hosted metasearch engine that queries many search engines at once.,https://github.com/searxng/searxng,https://docs.searxng.org/,docker (see repo)
+searxng,Search & scraping,Self-hosted server,Self-hosted metasearch engine that queries many search engines at once. Self-hosted on our server; the first step of blog research.,https://github.com/searxng/searxng,https://docs.searxng.org/,docker (see repo)
 trafilatura,Search & scraping,Python library,Extracts the main article text and metadata from a web page.,https://github.com/adbar/trafilatura,,python3 -m pip install trafilatura
 lighthouse,SEO & web audits,CLI,"Google's audit tool for performance, Core Web Vitals, accessibility and SEO.",https://github.com/GoogleChrome/lighthouse,,npm install -g lighthouse
 pa11y,SEO & web audits,CLI,Command-line accessibility tester for web pages.,https://github.com/pa11y/pa11y,,npm install -g pa11y
@@ -41,6 +37,7 @@ googleworkspace-cli,Data & docs,CLI,"Google's CLI for Drive, Docs, Sheets, Gmail
 jsonschema,Data & docs,Python library,Validates JSON data against a JSON Schema.,https://github.com/python-jsonschema/jsonschema,,python3 -m pip install jsonschema
 kaleido,Data & docs,Python library,"Exports Plotly charts to PNG, SVG or PDF without a browser.",https://github.com/plotly/kaleido,,python3 -m pip install kaleido
 Markdown,Data & docs,Python library,Converts Markdown to HTML in Python.,https://github.com/Python-Markdown/markdown,,python3 -m pip install Markdown
+markitdown,Data & docs,CLI,"Converts Office files and PDFs to Markdown so Claude reads text, not raw files. Saves tokens.",https://github.com/microsoft/markitdown,,pip install markitdown
 orjson,Data & docs,Python library,Fast JSON library for Python.,https://github.com/ijl/orjson,,python3 -m pip install orjson
 pandoc,Data & docs,CLI,"Converts documents between Markdown, HTML, DOCX, PDF and dozens of other formats.",https://github.com/jgm/pandoc,,brew install pandoc
 plotly,Data & docs,Python library,"Interactive charts in Python, exported to HTML or images.",https://github.com/plotly/plotly.py,,python3 -m pip install plotly
@@ -49,25 +46,26 @@ pyairtable,Data & docs,Python library,Python client for the Airtable API.,https:
 pypdf,Data & docs,Python library,"Pure-Python library to read, split, merge and watermark PDFs.",https://github.com/py-pdf/pypdf,,python3 -m pip install pypdf
 PyYAML,Data & docs,Python library,YAML parser for Python.,https://github.com/yaml/pyyaml,,python3 -m pip install PyYAML
 exiftool,Media,CLI,"Reads and writes image metadata (EXIF, IPTC, XMP).",https://github.com/exiftool/exiftool,,brew install exiftool
+faster-whisper,Media,Python library,"Fast Whisper speech-to-text. Podcast, interview and webinar transcripts, and caption timing.",https://github.com/SYSTRAN/faster-whisper,,pip install faster-whisper
 ffmpeg,Media,CLI,"Converts, cuts and filters almost any audio or video file.",https://github.com/FFmpeg/FFmpeg,,brew install ffmpeg
 fonttools,Media,Python library,Python font toolkit. We use it to measure text width for title pixel limits.,https://github.com/fonttools/fonttools,,python3 -m pip install fonttools
+hyperframes,Media,CLI,"HeyGen's open-source HTML-to-video renderer. Social clips, explainers and title cards made with Claude Code.",https://github.com/heygen-com/hyperframes,,npx hyperframes
 imagemagick,Media,CLI,"Batch-converts, resizes and crops images from the command line.",https://github.com/ImageMagick/ImageMagick,,brew install imagemagick
 jpeg-xl,Media,CLI,JPEG XL and jpegli encoders for smaller images at the same quality.,https://github.com/libjxl/libjxl,,brew install jpeg-xl
+kokoro-onnx,Media,Python library,Offline text-to-speech with the Kokoro model. We turn book chapters in Google Docs into MP3s for review.,https://github.com/thewh1teagle/kokoro-onnx,,pip install kokoro-onnx
 opencv-python-headless,Media,Python library,"OpenCV computer vision for Python, without the GUI parts.",https://github.com/opencv/opencv-python,,python3 -m pip install opencv-python-headless
 pillow,Media,Python library,"Python imaging library: open, resize, convert and draw on images.",https://github.com/python-pillow/Pillow,,python3 -m pip install pillow
 resvg,Media,CLI,Renders SVG files to PNG with high accuracy.,https://github.com/linebender/resvg,,brew install resvg
 yt-dlp,Media,CLI,"Downloads video, audio and subtitles from YouTube and many other sites.",https://github.com/yt-dlp/yt-dlp,,brew install yt-dlp
 ast-grep,Dev & CLI,CLI,Searches and rewrites code by syntax-tree pattern instead of plain text.,https://github.com/ast-grep/ast-grep,,brew install ast-grep
-colima,Dev & CLI,CLI,"Free, lightweight container runtime for macOS that runs Docker without Docker Desktop.",https://github.com/abiosoft/colima,,brew install colima
+cloudflared,Dev & CLI,CLI,Cloudflare Tunnel client. Puts our own read-only MCP connector online behind a company-only Google login.,https://github.com/cloudflare/cloudflared,,
 composer,Dev & CLI,CLI,PHP dependency manager. We use it for Joomla extensions and PHP libraries.,https://github.com/composer/composer,,brew install composer
-coreutils,Dev & CLI,CLI,"GNU versions of core shell utilities on macOS, such as gdate, gls and gsort.",https://github.com/coreutils/coreutils,https://www.gnu.org/software/coreutils/,brew install coreutils
 docker,Dev & CLI,CLI,Docker command-line client for building and running containers.,https://github.com/docker/cli,,brew install docker
 docker-buildx,Dev & CLI,CLI,Docker CLI plugin for multi-platform builds with BuildKit.,https://github.com/docker/buildx,,brew install docker-buildx
 docker-compose,Dev & CLI,CLI,Runs multi-container apps from one YAML file.,https://github.com/docker/compose,,brew install docker-compose
 gh,Dev & CLI,CLI,"GitHub's official CLI for repos, PRs, issues and the API.",https://github.com/cli/cli,https://cli.github.com/,brew install gh
 gitleaks,Dev & CLI,CLI,Scans repos and folders for hardcoded secrets before you push.,https://github.com/gitleaks/gitleaks,,brew install gitleaks
 node,Dev & CLI,CLI,"Node.js JavaScript runtime, used for browser automation and MCP servers.",https://github.com/nodejs/node,https://nodejs.org/,nvm install --lts
-nvm,Dev & CLI,CLI,Node Version Manager. Installs and switches Node.js versions.,https://github.com/nvm-sh/nvm,,see repo README
 p7zip,Dev & CLI,CLI,7-Zip archiver for the command line.,https://github.com/p7zip-project/p7zip,,brew install p7zip
 runpodctl,Dev & CLI,CLI,"CLI to create, manage and tear down RunPod GPU pods.",https://github.com/runpod/runpodctl,,brew install runpod/runpodctl/runpodctl
 shellcheck,Dev & CLI,CLI,Lints shell scripts and flags common bash bugs.,https://github.com/koalaman/shellcheck,,brew install shellcheck
@@ -76,15 +74,3 @@ tmux,Dev & CLI,CLI,Terminal multiplexer. Long jobs keep running after you discon
 typescript,Dev & CLI,CLI,Typed JavaScript. tsc type-checks and compiles our Node scripts.,https://github.com/microsoft/TypeScript,,npm install -g typescript
 uv,Dev & CLI,CLI,Very fast Python package and tool manager. uvx runs tools without installing them.,https://github.com/astral-sh/uv,https://docs.astral.sh/uv/,curl -LsSf https://astral.sh/uv/install.sh | sh
 yq,Dev & CLI,CLI,"jq-style processor for YAML, JSON, XML and TOML.",https://github.com/mikefarah/yq,,brew install yq
-asciidoc,Build toolchain,CLI,"Converts AsciiDoc text files to HTML, DocBook and man pages.",https://github.com/asciidoc-py/asciidoc-py,,brew install asciidoc
-cabal-install,Build toolchain,CLI,Builds and installs Haskell packages from Hackage.,https://github.com/haskell/cabal,,brew install cabal-install
-cmake,Build toolchain,CLI,Cross-platform build system generator for C and C++ projects.,https://github.com/Kitware/CMake,,brew install cmake
-ghc,Build toolchain,CLI,The Glasgow Haskell Compiler. Needed to build pandoc and other Haskell tools from source.,https://github.com/ghc/ghc,https://www.haskell.org/ghc/,brew install ghc
-go,Build toolchain,CLI,The Go programming language and toolchain.,https://github.com/golang/go,https://go.dev/,brew install go
-libgit2,Build toolchain,CLI,"C library for Git, used by tools that read repos without the git binary.",https://github.com/libgit2/libgit2,,brew install libgit2
-llvm,Build toolchain,CLI,"Compiler infrastructure: clang, lld and related tools.",https://github.com/llvm/llvm-project,,brew install llvm
-meson,Build toolchain,CLI,Fast build system used by many open-source C projects.,https://github.com/mesonbuild/meson,,brew install meson
-nasm,Build toolchain,CLI,"x86 assembler, needed to build fast media codecs from source.",https://github.com/netwide-assembler/nasm,,brew install nasm
-pkgconf,Build toolchain,CLI,Reports compiler and linker flags for installed libraries.,https://github.com/pkgconf/pkgconf,,brew install pkgconf
-sphinx-doc,Build toolchain,CLI,Builds documentation sites from reStructuredText and Markdown.,https://github.com/sphinx-doc/sphinx,,brew install sphinx-doc
-texinfo,Build toolchain,CLI,"GNU documentation format and tools, needed by some source builds.",,https://www.gnu.org/software/texinfo/,brew install texinfo
